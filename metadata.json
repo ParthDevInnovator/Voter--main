@@ -1,0 +1,8 @@
+
+{
+  "name": "SecureVote - Blockchain-Inspired Online Voting",
+  "description": "A robust, multi-layer identity verified online voting system featuring live election monitoring, admin controls, and AI-powered election insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
